@@ -17,6 +17,9 @@ These pages are for people who write apps and mods for it. New here? Start with 
 - [How the game's storage behaves](How-the-game's-storage-behaves)
 - [Asking the game](Asking-the-game)
 - [How requests are kept apart](How-requests-are-kept-apart)
+- [Joining the game's navigation](Joining-the-game's-navigation)
+- [Rules and limits of a navigation section](Rules-and-limits-of-a-navigation-section)
+- [How the game's navigation works](How-the-game's-navigation-works)
 - [Taking the keyboard](Taking-the-keyboard)
 - [How keyboard capture works](How-keyboard-capture-works)
 
@@ -55,6 +58,7 @@ These pages are for people who write apps and mods for it. New here? Start with 
 - [loop](loop-reference)
 - [shared](shared-reference)
 - [game](game-reference)
+- [nav](nav-reference)
 - [pages](pages-reference)
 - [loader](loader-reference)
 - [uiapps](uiapps-reference)
