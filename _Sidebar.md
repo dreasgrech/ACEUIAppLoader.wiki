@@ -18,6 +18,13 @@
 - [Taking the keyboard](Taking-the-keyboard)
 - [How keyboard capture works](How-keyboard-capture-works)
 
+**Changing the game's menus**
+
+- [Changing the game's menus](Changing-the-game's-menus)
+- [The game's own controls](The-game's-own-controls)
+- [A section on the UI APPS tab](A-section-on-the-UI-APPS-tab)
+- [How the game's menus are built](How-the-game's-menus-are-built)
+
 **The app drawer, windows and settings**
 
 - [The app drawer](The-app-drawer)
@@ -53,10 +60,31 @@
 - [window reference](window-reference)
 - [settings reference](settings-reference)
 
-**Long pages, being split into shorter ones**
+**For authors of existing mods**
 
-- [Changing the game's menus](Changing-the-game's-menus)
 - [Making an existing mod work with the loader](Making-an-existing-mod-work-with-the-loader)
+- [Keeping your files in your own package](Keeping-your-files-in-your-own-package)
+- [Keeping the loader's name free](Keeping-the-loader's-name-free)
+- [If your mod installs or carries the loader](If-your-mod-installs-or-carries-the-loader)
+- [Reading which loader is installed](Reading-which-loader-is-installed)
+- [Useful things for an existing mod](Useful-things-for-an-existing-mod)
+- [Two mods that depend on each other](Two-mods-that-depend-on-each-other)
+- [What this engine does not do](What-this-engine-does-not-do)
+- [Testing your mod](Testing-your-mod)
+- [Reading the log](Reading-the-log)
+- [What we promise](What-we-promise)
+
+**How the loader works**
+
 - [How it works](How-it-works)
+- [Why an override is a coin toss](Why-an-override-is-a-coin-toss)
+- [What makes the override reliable](What-makes-the-override-reliable)
+- [How reliable the override is](How-reliable-the-override-is)
+- [The first measurement](The-first-measurement)
+- [Finding the apps](Finding-the-apps)
+- [Rules that cost a launch to learn](Rules-that-cost-a-launch-to-learn)
+- [What the game provides for mods](What-the-game-provides-for-mods)
+- [When the game updates](When-the-game-updates)
+- [Builds that come out the same](Builds-that-come-out-the-same)
 
 <!-- written by tools/publish_wiki.py from docs/: change it there, not here -->
