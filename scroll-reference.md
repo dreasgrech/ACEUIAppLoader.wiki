@@ -1,5 +1,3 @@
-# scroll reference
-
 `ACEUIAppLoader.scroll` scrolls a list. The engine ignores `overflow: auto`, so a list needs this. Source: `src/ACEUIAppLoader.scroll.js`.
 
 ```js

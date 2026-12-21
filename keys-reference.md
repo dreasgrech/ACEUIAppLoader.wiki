@@ -1,5 +1,3 @@
-# keys reference
-
 `ACEUIAppLoader.keys` recognises keys and binds hotkeys. Source: `src/ACEUIAppLoader.keys.js`.
 
 | Call | What it does |

@@ -1,5 +1,3 @@
-# pages reference
-
 `ACEUIAppLoader.pages` changes the game's own menus: the pause menu, Settings, the server list, any page. Source: `src/ACEUIAppLoader.pages.js`.
 
 Start with [Changing the game's menus](Changing-the-game's-menus).

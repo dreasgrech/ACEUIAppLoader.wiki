@@ -1,5 +1,3 @@
-# dom reference
-
 `ACEUIAppLoader.dom` makes elements, keeps track of listeners and presses controls. Source: `src/ACEUIAppLoader.dom.js`.
 
 ## Making and changing elements

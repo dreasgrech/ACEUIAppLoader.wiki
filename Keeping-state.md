@@ -1,5 +1,3 @@
-# Keeping state
-
 Where an app can keep things, and which place to pick.
 
 | Place | Survives Escape and resume | Survives a game restart | Use it for |

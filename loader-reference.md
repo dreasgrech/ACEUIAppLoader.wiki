@@ -1,5 +1,3 @@
-# loader reference
-
 `ACEUIAppLoader.loader` finds, loads and starts apps. Source: `src/ACEUIAppLoader.loader.js`.
 
 ## What it does

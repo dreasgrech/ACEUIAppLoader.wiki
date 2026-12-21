@@ -1,5 +1,3 @@
-# The app handle
-
 `ACEUIAppLoader.app("<name>")` tells an app who it is. Everything on this page is on that object, called `me` here.
 
 ```js

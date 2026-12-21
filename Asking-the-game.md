@@ -1,5 +1,3 @@
-# Asking the game
-
 Send the game a command and get its answer as a promise, with a time limit.
 
 ```js

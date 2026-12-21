@@ -1,5 +1,3 @@
-# What the library already does
-
 Things every panel needed, and that two or three apps had each written their own copy of before they moved into the library. If you are about to write one of these, it is already here.
 
 | You want to | Use |
@@ -33,7 +31,8 @@ Only `data-noright` keeps the click after a right release from being swallowed. 
 
 ## See also
 
-- [A settings page per app](The-surfaces-the-loader-draws#a-settings-page-per-app)
+- [A settings page for your app](A-settings-page-for-your-app)
+- [Right-click and the settings window](Right-click-and-the-settings-window)
 - [The library at a glance](The-library-at-a-glance)
 
 <!-- written by tools/publish_wiki.py from docs/: change it there, not here -->

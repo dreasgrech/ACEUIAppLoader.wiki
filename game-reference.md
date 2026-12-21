@@ -1,5 +1,3 @@
-# game reference
-
 `ACEUIAppLoader.game` asks the game something. In loader releases after 0.29.1. Source: `src/ACEUIAppLoader.game.js`.
 
 Start with [Asking the game](Asking-the-game), and read its warning about payloads first: the loader knows nothing of the game's protocol.

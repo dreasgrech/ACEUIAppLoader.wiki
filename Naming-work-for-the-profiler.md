@@ -1,5 +1,3 @@
-# Naming work for the profiler
-
 Give the parts of your frame a name, and the profiler can say where the time went.
 
 ```js

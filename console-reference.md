@@ -1,5 +1,3 @@
-# console reference
-
 `ACEUIAppLoader.console` keeps what the page logged, so a tool can show it. Source: `src/ACEUIAppLoader.console.js`.
 
 ## What it does

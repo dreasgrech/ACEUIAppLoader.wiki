@@ -1,5 +1,3 @@
-# panel reference
-
 `ACEUIAppLoader.panel` makes an element a draggable panel that remembers where it was. Source: `src/ACEUIAppLoader.panel.js`.
 
 Most apps do not call it directly: `me.panel(root, onFrame)` does it for you.

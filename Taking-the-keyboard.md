@@ -1,5 +1,3 @@
-# Taking the keyboard
-
 An app that takes typed input has to stop the game reading those keys as car controls. Otherwise typing toggles headlights and wipers, and the arrow keys move the seat.
 
 ```js

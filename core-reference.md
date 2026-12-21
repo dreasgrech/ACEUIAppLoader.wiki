@@ -1,5 +1,3 @@
-# core reference
-
 The helpers directly on `ACEUIAppLoader`. Source: `src/ACEUIAppLoader.core.js`.
 
 ## About the page

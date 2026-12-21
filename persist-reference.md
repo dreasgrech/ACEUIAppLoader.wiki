@@ -1,5 +1,3 @@
-# persist reference
-
 `ACEUIAppLoader.persist` is the three places an app can keep state. Source: `src/ACEUIAppLoader.persist.js`.
 
 Start with [Keeping state](Keeping-state) for which one to use.

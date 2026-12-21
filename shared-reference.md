@@ -1,5 +1,3 @@
-# shared reference
-
 `ACEUIAppLoader.shared` is how one app offers something to another. Source: `src/ACEUIAppLoader.shared.js`.
 
 ```js

@@ -1,5 +1,3 @@
-# Changing the game's menus
-
 The HUD is one page of nineteen. The loader runs on every one of them (intro, main menu, single player, multiplayer, Settings, the pitlane and pause menu, car selection, the paint shop and the rest), and an app runs on the pages its `app.json` lists. `ACEUIAppLoader.pages` is how an app changes what the game draws there: a button in the pause menu, a section in Settings, extra information on each server in the list.
 
 ## How the stock menus are built

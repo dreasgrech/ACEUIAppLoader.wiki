@@ -1,5 +1,3 @@
-# The app.json file
-
 The one file that describes an app. It holds only what cannot be worked out from the folder.
 
 ```json

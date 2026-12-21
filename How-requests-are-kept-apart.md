@@ -1,5 +1,3 @@
-# How requests are kept apart
-
 What `game.request` does so that two requests do not get each other's answers, and where that protection ends.
 
 ## The problem

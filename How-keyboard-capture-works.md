@@ -1,5 +1,3 @@
-# How keyboard capture works
-
 What `ACEUIAppLoader.input` switches in the game, and how the player always gets the keyboard back.
 
 ## Two flags, and both are needed

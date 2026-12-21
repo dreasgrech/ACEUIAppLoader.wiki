@@ -1,5 +1,3 @@
-# loop reference
-
 `ACEUIAppLoader.loop` is the frame loop, and fixed-rate sampling on top of it. Source: `src/ACEUIAppLoader.loop.js`.
 
 Most apps do not call it directly: `me.panel(root, onFrame)` starts and stops a loop for you.

@@ -1,5 +1,3 @@
-# The app lifecycle
-
 When the loader starts and stops your app, and the two rules that fail quietly if you ignore them.
 
 ```mermaid
@@ -59,6 +57,6 @@ An app that is switched off is not running, so it cannot hold its own show/hide 
 ## See also
 
 - [The app handle](The-app-handle)
-- [The surfaces the loader draws](The-surfaces-the-loader-draws) for the drawer that switches apps on and off
+- [The app drawer](The-app-drawer), which switches apps on and off
 
 <!-- written by tools/publish_wiki.py from docs/: change it there, not here -->

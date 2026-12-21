@@ -1,5 +1,3 @@
-# The library at a glance
-
 One global, `ACEUIAppLoader` (also `window.ACEUIAppLoader`), with one part per source file. Apps only ever talk to `ACEUIAppLoader.*`.
 
 | Part | What it is for | Reference |
@@ -18,7 +16,9 @@ One global, `ACEUIAppLoader` (also `window.ACEUIAppLoader`), with one part per s
 | `.loader` | finding, loading and starting apps | [loader](loader-reference) |
 | `.uiapps` | the loader's section on the UI APPS tab | [uiapps](uiapps-reference) |
 | `.input` | keeping typed keys out of the car | [Taking the keyboard](Taking-the-keyboard) |
-| `.drawer`, `.window`, `.settings` | the app drawer, windows and settings pages | [The surfaces the loader draws](The-surfaces-the-loader-draws) |
+| `.drawer` | the app drawer | [drawer](drawer-reference) |
+| `.window` | draggable windows | [window](window-reference) |
+| `.settings` | a settings page per app | [settings](settings-reference) |
 
 The parts down to `.uiapps` are listed in the order they load, because each builds on the ones before it.
 
@@ -28,6 +28,6 @@ Most apps need only the app handle and a few calls:
 
 - [The app handle](The-app-handle): everything on `me`
 - [What the library already does](What-the-library-already-does)
-- [The surfaces the loader draws](The-surfaces-the-loader-draws): the app drawer, windows and a settings page per app
+- [The app drawer](The-app-drawer), [Windows](Windows) and [A settings page for your app](A-settings-page-for-your-app)
 
 <!-- written by tools/publish_wiki.py from docs/: change it there, not here -->

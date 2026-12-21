@@ -1,5 +1,3 @@
-# How the game's storage behaves
-
 What `window.STORAGE` is, and the traps `persist.updateStore` exists to keep apps out of.
 
 ## What it is

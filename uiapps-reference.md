@@ -1,5 +1,3 @@
-# uiapps reference
-
 `ACEUIAppLoader.uiapps` is the loader's own section on the UI APPS tab, in Settings > Gameplay. It runs on `settings.html` only. Source: `src/ACEUIAppLoader.uiapps.js`.
 
 ## What the section shows

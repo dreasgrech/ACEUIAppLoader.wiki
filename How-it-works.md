@@ -1,5 +1,3 @@
-# How it works
-
 The game serves every UI page — menu, in-game, HUD — from `content.kspkg`, and loads `uiresources/js/cohtml.js` first on each of them. This repo ships one package containing our copy of that file: the untouched stock script with the library appended. That is the whole injection mechanism. Everything else is a consequence of it.
 
 ## Getting the library into the page
