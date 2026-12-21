@@ -1,5 +1,3 @@
-# ACE UI App Loader
-
 Support for custom UI apps in Assetto Corsa EVO. The loader, its downloads and how to install it are on the [repository's front page](https://github.com/dreasgrech/ACEUIAppLoader#readme).
 
 These pages are for people who write apps and mods for it. New here? Start with [Your first app](Your-first-app).
