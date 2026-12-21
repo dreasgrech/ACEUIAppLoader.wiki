@@ -5,7 +5,7 @@ in the order below because each builds on the previous. Apps only ever talk to
 `ACEUIAppLoader.*`.
 
 The surfaces the loader draws for you -- the app drawer, windows and a settings page per
-app -- are in [`ui.md`](The-surfaces-the-loader-draws); the app lifecycle is in [`writing-an-app.md`](Writing-an-app).
+app -- are in [`ui.md`](The-surfaces-the-loader-draws); the app lifecycle is in [The app lifecycle](The-app-lifecycle).
 
 ## The namespaces
 
