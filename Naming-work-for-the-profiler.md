@@ -19,6 +19,6 @@ Name the parts worth separating and it can say where the 2 ms went.
 
 ## See also
 
-- [The library](The-library)
+- [The library at a glance](The-library-at-a-glance)
 
 <!-- written by tools/publish_wiki.py from docs/: change it there, not here -->

@@ -34,6 +34,6 @@ Only `data-noright` keeps the click after a right release from being swallowed. 
 ## See also
 
 - [A settings page per app](The-surfaces-the-loader-draws#a-settings-page-per-app)
-- [The library](The-library)
+- [The library at a glance](The-library-at-a-glance)
 
 <!-- written by tools/publish_wiki.py from docs/: change it there, not here -->

@@ -67,6 +67,6 @@ me.log("hello");            // [My App] hello
 ## See also
 
 - [The app lifecycle](The-app-lifecycle)
-- [The library](The-library) for everything that is not on `me`
+- [The library at a glance](The-library-at-a-glance) for everything that is not on `me`
 
 <!-- written by tools/publish_wiki.py from docs/: change it there, not here -->
