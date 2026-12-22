@@ -18,6 +18,7 @@
 - [Joining the game's navigation](Joining-the-game's-navigation)
 - [Rules and limits of a navigation section](Rules-and-limits-of-a-navigation-section)
 - [How the game's navigation works](How-the-game's-navigation-works)
+- [Showing a notification](Showing-a-notification)
 - [Taking the keyboard](Taking-the-keyboard)
 - [How keyboard capture works](How-keyboard-capture-works)
 
@@ -57,6 +58,7 @@
 - [shared](shared-reference)
 - [game](game-reference)
 - [nav](nav-reference)
+- [notify](notify-reference)
 - [pages](pages-reference)
 - [loader](loader-reference)
 - [uiapps](uiapps-reference)

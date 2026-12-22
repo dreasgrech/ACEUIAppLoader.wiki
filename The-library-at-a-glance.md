@@ -13,6 +13,7 @@ One global, `ACEUIAppLoader` (also `window.ACEUIAppLoader`), with one part per s
 | `.shared` | what one app offers another | [shared](shared-reference) |
 | `.game` | asking the game something | [game](game-reference) |
 | `.nav` | an app's own screen in the game's pad navigation | [nav](nav-reference) |
+| `.notify` | a line of text in the game's own notifications | [notify](notify-reference) |
 | `.pages` | changing the game's own menus | [pages](pages-reference) |
 | `.loader` | finding, loading and starting apps | [loader](loader-reference) |
 | `.uiapps` | the loader's section on the UI APPS tab | [uiapps](uiapps-reference) |
