@@ -7,6 +7,7 @@ These pages are for people who write apps and mods for it. New here? Start with 
 - [Your first app](Your-first-app)
 - [The app.json file](The-app.json-file)
 - [Naming your app](Naming-your-app)
+- [When an app takes over a name](When-an-app-takes-over-a-name)
 - [A pack of apps](A-pack-of-apps)
 - [The app lifecycle](The-app-lifecycle)
 - [The app handle](The-app-handle)
