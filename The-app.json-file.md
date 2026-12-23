@@ -16,6 +16,7 @@ The one file that describes an app. It holds only what cannot be worked out from
 | `files` | other files the app fetches itself, such as a `.wasm` | none |
 | `root` | `false` for no root element | a root is made |
 | `developer` | `true` for a tool, shown only with DEVELOPER APPS on | `false` |
+| `apps` | a list of app names: makes the folder [a pack of apps](A-pack-of-apps), not an app | |
 | `name` | must equal the folder's name if given; see [Naming your app](Naming-your-app) | the folder's name |
 
 ## Good to know
@@ -37,6 +38,7 @@ A missing file is harmless: one warning in the log. A folder is fatal. The loade
 
 - [Your first app](Your-first-app)
 - [Naming your app](Naming-your-app)
+- [A pack of apps](A-pack-of-apps)
 - [Changing the game's menus](Changing-the-game's-menus) for apps that run on pages other than the HUD
 
 <!-- written by tools/publish_wiki.py from docs/: change it there, not here -->

@@ -51,6 +51,7 @@ If `app.json` has a `name` key, it must equal the folder's name, or the app is s
 ## See also
 
 - [The app.json file](The-app.json-file)
+- [A pack of apps](A-pack-of-apps)
 - [Your first app](Your-first-app)
 - [Keeping state](Keeping-state)
 
