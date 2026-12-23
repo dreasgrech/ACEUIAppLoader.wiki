@@ -30,20 +30,21 @@
 - [A section on the UI APPS tab](A-section-on-the-UI-APPS-tab)
 - [How the game's menus are built](How-the-game's-menus-are-built)
 
-**The app drawer, windows and settings**
+**The app drawer, windows and options**
 
 - [The app drawer](The-app-drawer)
-- [The app drawer's own settings](The-app-drawer's-own-settings)
+- [The app drawer's own options](The-app-drawer's-own-options)
 - [How the drawer opens](How-the-drawer-opens)
+- [Highlighting your app from the drawer](Highlighting-your-app-from-the-drawer)
 - [Apps on the racing and free roam HUDs](Apps-on-the-racing-and-free-roam-HUDs)
 - [Where switches and settings are kept](Where-switches-and-settings-are-kept)
 - [Windows](Windows)
 - [Where a window opens](Where-a-window-opens)
 - [Windows that survive a reload](Windows-that-survive-a-reload)
-- [A settings page for your app](A-settings-page-for-your-app)
+- [An options window for your app](An-options-window-for-your-app)
 - [Setting types](Setting-types)
-- [Laying out a settings page](Laying-out-a-settings-page)
-- [Right-click and the settings window](Right-click-and-the-settings-window)
+- [Laying out the options window](Laying-out-the-options-window)
+- [Right-click and the options window](Right-click-and-the-options-window)
 
 **Reference**
 

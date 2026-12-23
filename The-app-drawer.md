@@ -31,7 +31,7 @@ ACEUIAppLoader.app("telemetry").mount(ACEUITelemetry.attach, ACEUITelemetry.deta
 
 ## The OPTIONS button
 
-Declaring settings puts the button on your row; most apps need nothing more. See [A settings page for your app](A-settings-page-for-your-app).
+Declaring settings puts the button on your row; most apps need nothing more. See [An options window for your app](An-options-window-for-your-app).
 
 An app with something more bespoke registers what to open:
 
@@ -53,8 +53,9 @@ An app on the screen with no row to switch it off again is exactly what this pre
 
 ## See also
 
-- [The app drawer's own settings](The-app-drawer's-own-settings)
+- [The app drawer's own options](The-app-drawer's-own-options)
 - [How the drawer opens](How-the-drawer-opens)
+- [Highlighting your app from the drawer](Highlighting-your-app-from-the-drawer)
 - [Apps on the racing and free roam HUDs](Apps-on-the-racing-and-free-roam-HUDs)
 - [drawer reference](drawer-reference)
 

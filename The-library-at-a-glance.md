@@ -21,7 +21,7 @@ One global, `ACEUIAppLoader` (also `window.ACEUIAppLoader`), with one part per s
 | `.input` | keeping typed keys out of the car | [Taking the keyboard](Taking-the-keyboard) |
 | `.drawer` | the app drawer | [drawer](drawer-reference) |
 | `.window` | draggable windows | [window](window-reference) |
-| `.settings` | a settings page per app | [settings](settings-reference) |
+| `.settings` | a options window per app | [settings](settings-reference) |
 
 The parts down to `.uiapps` are listed in the order they load, because each builds on the ones before it.
 
@@ -31,6 +31,6 @@ Most apps need only the app handle and a few calls:
 
 - [The app handle](The-app-handle): everything on `me`
 - [What the library already does](What-the-library-already-does)
-- [The app drawer](The-app-drawer), [Windows](Windows) and [A settings page for your app](A-settings-page-for-your-app)
+- [The app drawer](The-app-drawer), [Windows](Windows) and [An options window for your app](An-options-window-for-your-app)
 
 <!-- written by tools/publish_wiki.py from docs/: change it there, not here -->

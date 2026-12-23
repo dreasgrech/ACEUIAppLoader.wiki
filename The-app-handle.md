@@ -61,7 +61,7 @@ me.log("hello");            // [My App] hello
 
 See [Showing a notification](Showing-a-notification) and [Asking in a dialog](Asking-in-a-dialog). In loader releases after 0.29.1.
 
-## For apps with their own settings screen or widgets
+## For apps with their own options screen or widgets
 
 | Call | What it does |
 | --- | --- |
@@ -69,7 +69,8 @@ See [Showing a notification](Showing-a-notification) and [Asking in a dialog](As
 | `widgets(fn)` | `fn` returns the app's widget elements, so the drawer can tint them |
 
 - An app that declares settings with `settings.define` does not need `options`.
-- `widgets` is only for an app whose widget is not a `me.panel`. It is called about once a second while the pointer is on the app's row, so keep it cheap.
+- `widgets` is for an app whose widget is neither a `me.panel` nor its own root element: the drawer finds those two by itself. See [Highlighting your app from the drawer](Highlighting-your-app-from-the-drawer).
+- It is called about once a second while the pointer is on the app's row, so keep it cheap. Return an empty list to have nothing highlighted.
 
 ## See also
 

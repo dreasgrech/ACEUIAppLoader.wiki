@@ -1,4 +1,4 @@
-How to keep a settings page with many rows from reading as a wall.
+How to keep a options window with many rows from reading as a wall.
 
 ![The Better Delta Bar's settings: sections, two controls to a row, joined pills and a row of chips](https://github.com/user-attachments/assets/c4445eca-0d39-4944-ae6d-fcd206bff457)
 
@@ -73,6 +73,6 @@ The Better Delta Bar's page: four sections, two controls to a row, a row of chip
 ## See also
 
 - [Setting types](Setting-types)
-- [A settings page for your app](A-settings-page-for-your-app)
+- [An options window for your app](An-options-window-for-your-app)
 
 <!-- written by tools/publish_wiki.py from docs/: change it there, not here -->

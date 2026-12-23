@@ -62,6 +62,6 @@ Once, when it is built:
 
 ## See also
 
-- [The app drawer's own settings](The-app-drawer's-own-settings)
+- [The app drawer's own options](The-app-drawer's-own-options)
 
 <!-- written by tools/publish_wiki.py from docs/: change it there, not here -->

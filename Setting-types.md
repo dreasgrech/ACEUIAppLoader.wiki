@@ -1,4 +1,4 @@
-The kinds of row a settings page can have.
+The kinds of row a options window can have.
 
 | Type | What the player sees |
 | --- | --- |
@@ -34,7 +34,7 @@ A hotkey the player can rebind. Clicking the control waits for a key.
 - **The value `""` is unbound.** The control says so, or shows the spec's own `empty` word, and the hotkey never fires.
 - **Delete while the control waits** stores `""`.
 
-This type is why the settings page exists. Apps that hardcode hotkeys collide with whatever the player has bound in the game.
+This type is why the options window exists. Apps that hardcode hotkeys collide with whatever the player has bound in the game.
 
 ## `text`
 
@@ -64,10 +64,10 @@ These two carry no value.
 
 ## `section`
 
-A header that every spec after it belongs to, until the next section. See [Laying out a settings page](Laying-out-a-settings-page).
+A header that every spec after it belongs to, until the next section. See [Laying out the options window](Laying-out-the-options-window).
 
 ## See also
 
-- [A settings page for your app](A-settings-page-for-your-app)
+- [An options window for your app](An-options-window-for-your-app)
 
 <!-- written by tools/publish_wiki.py from docs/: change it there, not here -->

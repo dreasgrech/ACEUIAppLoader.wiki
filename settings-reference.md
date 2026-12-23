@@ -1,6 +1,6 @@
-`ACEUIAppLoader.settings` is a settings page per app. Source: `src/ACEUIAppLoader.settings.js`.
+`ACEUIAppLoader.settings` is a options window per app. Source: `src/ACEUIAppLoader.settings.js`.
 
-Start with [A settings page for your app](A-settings-page-for-your-app).
+Start with [An options window for your app](An-options-window-for-your-app).
 
 ## Declaring and reading
 
@@ -15,13 +15,13 @@ Start with [A settings page for your app](A-settings-page-for-your-app).
 
 ## The layout argument of `define`
 
-`{ width, hints, title, rightClick, rightClickCloses }`. See [Laying out a settings page](Laying-out-a-settings-page) and [Right-click and the settings window](Right-click-and-the-settings-window).
+`{ width, hints, title, rightClick, rightClickCloses }`. See [Laying out the options window](Laying-out-the-options-window) and [Right-click and the options window](Right-click-and-the-options-window).
 
 ## The window
 
 | Call | What it does |
 | --- | --- |
-| `open(app, near)` | opens the app's settings window |
+| `open(app, near)` | opens the app's options window |
 | `close(app)` | closes it |
 | `toggle(app)` | opens or closes it |
 | `isOpen(app)` | whether it is open |
