@@ -18,6 +18,7 @@
 - [Asking the game](Asking-the-game)
 - [How requests are kept apart](How-requests-are-kept-apart)
 - [Joining the game's navigation](Joining-the-game's-navigation)
+- [Taking over the menu actions](Taking-over-the-menu-actions)
 - [Rules and limits of a navigation section](Rules-and-limits-of-a-navigation-section)
 - [How the game's navigation works](How-the-game's-navigation-works)
 - [Showing a notification](Showing-a-notification)

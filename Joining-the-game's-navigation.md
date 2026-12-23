@@ -31,6 +31,8 @@ Needs loader 0.30.0 or newer.
 - **Back comes to you before the game's page.** Return `true` from `onCancel` and the page does nothing.
 - **Escape closes your screen and nothing more.** The game is not paused and the page does not go back.
 
+The game still acts on the other controls: Start on a controller pauses the car. To stop that too, see [Taking over the menu actions](Taking-over-the-menu-actions).
+
 ## Options
 
 The first argument is your app's name. The second is the options.
@@ -71,6 +73,7 @@ The first argument is your app's name. The second is the options.
 
 ## See also
 
+- [Taking over the menu actions](Taking-over-the-menu-actions)
 - [Rules and limits of a navigation section](Rules-and-limits-of-a-navigation-section): what your elements must not do, and where it works
 - [How the game's navigation works](How-the-game's-navigation-works)
 - [nav reference](nav-reference)
