@@ -1,4 +1,4 @@
-`ACEUIAppLoader.dialog` asks a question in the game's own dialog. In loader releases after 0.29.1. Source: `src/ACEUIAppLoader.dialog.js`.
+`ACEUIAppLoader.dialog` asks a question in the game's own dialog. Needs loader 0.30.0 or newer. Source: `src/ACEUIAppLoader.dialog.js`.
 
 Start with [Asking in a dialog](Asking-in-a-dialog).
 

@@ -59,7 +59,7 @@ me.log("hello");            // [My App] hello
 | `notify(text, options)` | a line in the game's own notifications, with the app's title above it |
 | `dialog(options)` | a question in the game's own dialog; a promise of the answer |
 
-See [Showing a notification](Showing-a-notification) and [Asking in a dialog](Asking-in-a-dialog). In loader releases after 0.29.1.
+See [Showing a notification](Showing-a-notification) and [Asking in a dialog](Asking-in-a-dialog). Needs loader 0.30.0 or newer.
 
 ## For apps with their own options screen or widgets
 

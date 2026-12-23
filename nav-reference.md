@@ -1,4 +1,4 @@
-`ACEUIAppLoader.nav` puts an app's own screen into the game's pad and keyboard navigation. In loader releases after 0.29.1. Source: `src/ACEUIAppLoader.nav.js`.
+`ACEUIAppLoader.nav` puts an app's own screen into the game's pad and keyboard navigation. Needs loader 0.30.0 or newer. Source: `src/ACEUIAppLoader.nav.js`.
 
 Start with [Joining the game's navigation](Joining-the-game's-navigation).
 
