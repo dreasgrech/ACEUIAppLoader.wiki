@@ -21,6 +21,7 @@ These pages are for people who write apps and mods for it. New here? Start with 
 - [Rules and limits of a navigation section](Rules-and-limits-of-a-navigation-section)
 - [How the game's navigation works](How-the-game's-navigation-works)
 - [Showing a notification](Showing-a-notification)
+- [Asking in a dialog](Asking-in-a-dialog)
 - [Taking the keyboard](Taking-the-keyboard)
 - [How keyboard capture works](How-keyboard-capture-works)
 
@@ -59,6 +60,7 @@ These pages are for people who write apps and mods for it. New here? Start with 
 - [loop](loop-reference)
 - [shared](shared-reference)
 - [game](game-reference)
+- [dialog](dialog-reference)
 - [nav](nav-reference)
 - [notify](notify-reference)
 - [pages](pages-reference)

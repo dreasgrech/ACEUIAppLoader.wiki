@@ -57,8 +57,9 @@ me.log("hello");            // [My App] hello
 | Call | What it does |
 | --- | --- |
 | `notify(text, options)` | a line in the game's own notifications, with the app's title above it |
+| `dialog(options)` | a question in the game's own dialog; a promise of the answer |
 
-See [Showing a notification](Showing-a-notification). In loader releases after 0.29.1.
+See [Showing a notification](Showing-a-notification) and [Asking in a dialog](Asking-in-a-dialog). In loader releases after 0.29.1.
 
 ## For apps with their own settings screen or widgets
 
