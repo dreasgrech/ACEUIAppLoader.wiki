@@ -8,7 +8,9 @@ me.dialog({ message: "Delete this lap?", confirm: "DELETE", cancel: "KEEP" }).th
 });
 ```
 
-![What that code shows, for an app titled "My App": the title, the question, and the buttons DELETE and KEEP](https://raw.githubusercontent.com/dreasgrech/ACEUIAppLoader/main/docs/images/dialog.jpg)
+![What that code shows, for an app titled "My App": the title, the question, and the buttons DELETE and KEEP](https://raw.githubusercontent.com/dreasgrech/ACEUIAppLoader/main/docs/images/dialog-question.jpg)
+
+There are five kinds, each with a picture and its code: see [Kinds of dialog](Kinds-of-dialog).
 
 ## Options
 
@@ -82,6 +84,7 @@ The loader closes your dialog for you when it stops your app.
 
 ## See also
 
+- [Kinds of dialog](Kinds-of-dialog)
 - [dialog reference](dialog-reference)
 - [Showing a notification](Showing-a-notification)
 

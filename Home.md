@@ -23,7 +23,9 @@ These pages are for people who write apps and mods for it. New here? Start with 
 - [Rules and limits of a navigation section](Rules-and-limits-of-a-navigation-section)
 - [How the game's navigation works](How-the-game's-navigation-works)
 - [Showing a notification](Showing-a-notification)
+- [Kinds of notification](Kinds-of-notification)
 - [Asking in a dialog](Asking-in-a-dialog)
+- [Kinds of dialog](Kinds-of-dialog)
 - [Taking the keyboard](Taking-the-keyboard)
 - [How keyboard capture works](How-keyboard-capture-works)
 

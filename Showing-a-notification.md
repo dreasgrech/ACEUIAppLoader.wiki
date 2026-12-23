@@ -11,6 +11,8 @@ The app's title stands above the text, so the player sees who is speaking.
 
 ![What that code shows, for an app titled "My App": two notifications at the top right of the main menu](https://raw.githubusercontent.com/dreasgrech/ACEUIAppLoader/main/docs/images/notification.jpg)
 
+Each kind has its own picture and code: see [Kinds of notification](Kinds-of-notification).
+
 ## Options
 
 | Option | What it does | Default |
@@ -54,6 +56,7 @@ The same call, with no label unless one is given.
 
 ## See also
 
+- [Kinds of notification](Kinds-of-notification)
 - [notify reference](notify-reference)
 - [The app handle](The-app-handle)
 
