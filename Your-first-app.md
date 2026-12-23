@@ -17,7 +17,7 @@ myapp/
 { "version": "0.1.0", "styles": ["myapp.css"], "scripts": ["myapp.js"] }
 ```
 
-The app's name is the folder's name. Every other key is optional: see [The app.json file](The-app.json-file).
+The app's name is the folder's name: give it a prefix of your own, as [Naming your app](Naming-your-app) explains. Every other key is optional: see [The app.json file](The-app.json-file).
 
 ## 3. Write the script
 
