@@ -60,6 +60,15 @@
 - [Laying out the options window](Laying-out-the-options-window)
 - [Right-click and the options window](Right-click-and-the-options-window)
 
+**The built-in tools**
+
+- [The built-in tools](The-built-in-tools)
+- [The Dev Console](The-Dev-Console)
+- [Running JavaScript in the Dev Console](Running-JavaScript-in-the-Dev-Console)
+- [Dev Console commands](Dev-Console-commands)
+- [The UI Profiler](The-UI-Profiler)
+- [The Capabilities Probe](The-Capabilities-Probe)
+
 **Reference**
 
 - [The library at a glance](The-library-at-a-glance)
