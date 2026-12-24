@@ -64,6 +64,7 @@ These pages are for people who write apps and mods for it. New here? Start with 
 - [scroll](scroll-reference)
 - [persist](persist-reference)
 - [panel](panel-reference)
+- [panel: how it behaves](How-a-panel-behaves)
 - [loop](loop-reference)
 - [shared](shared-reference)
 - [game](game-reference)
