@@ -1,5 +1,13 @@
 [Home](Home)
 
+**For players**
+
+- [Installing the loader](Installing-the-loader)
+- [Installing an app](Installing-an-app)
+- [Using your apps](Using-your-apps)
+- [When something is not right](When-something-is-not-right)
+- [Updating and removing](Updating-and-removing)
+
 **Getting started**
 
 - [Your first app](Your-first-app)

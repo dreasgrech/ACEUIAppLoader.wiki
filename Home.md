@@ -1,6 +1,15 @@
-Support for custom UI apps in Assetto Corsa EVO. The loader, its downloads and how to install it are on the [repository's front page](https://github.com/dreasgrech/ACEUIAppLoader#readme).
+Support for custom UI apps in Assetto Corsa EVO. The loader and its downloads are on the [repository's front page](https://github.com/dreasgrech/ACEUIAppLoader#readme).
 
-These pages are for people who write apps and mods for it. New here? Start with [Your first app](Your-first-app).
+- **Playing with apps?** Start with [Installing the loader](Installing-the-loader).
+- **Writing an app or a mod?** Start with [Your first app](Your-first-app).
+
+## For players
+
+- [Installing the loader](Installing-the-loader)
+- [Installing an app](Installing-an-app)
+- [Using your apps](Using-your-apps)
+- [When something is not right](When-something-is-not-right)
+- [Updating and removing](Updating-and-removing)
 
 ## Getting started
 
