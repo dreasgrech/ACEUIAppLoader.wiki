@@ -34,6 +34,8 @@ Copy the function and its stylesheet into your app, and change the class names t
 
 One app with all four advanced controls, reading the car every frame.
 
+![The app in the car: a dark panel with the speed, a throttle bar, a rev dial, a scrolling graph, a switch and a button](https://raw.githubusercontent.com/dreasgrech/ACEUIAppLoader/main/docs/images/controls-panel.jpg)
+
 ```js
 const me = ACEUIAppLoader.app("controls");
 
