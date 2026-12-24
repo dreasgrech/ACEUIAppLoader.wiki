@@ -11,6 +11,8 @@
 **Getting started**
 
 - [Your first app](Your-first-app)
+- [Trying your app](Trying-your-app)
+- [Shipping your app](Shipping-your-app)
 - [The app.json file](The-app.json-file)
 - [Naming your app](Naming-your-app)
 - [When an app takes over a name](When-an-app-takes-over-a-name)
@@ -22,6 +24,7 @@
 
 **Guides**
 
+- [Reading the game's data](Reading-the-game's-data)
 - [Keeping state](Keeping-state)
 - [How the game's storage behaves](How-the-game's-storage-behaves)
 - [Asking the game](Asking-the-game)
@@ -62,6 +65,20 @@
 - [Setting types](Setting-types)
 - [Laying out the options window](Laying-out-the-options-window)
 - [Right-click and the options window](Right-click-and-the-options-window)
+
+**Building controls**
+
+- [Building controls](Building-controls)
+- [A readout and a bar](A-readout-and-a-bar)
+- [A button and a switch](A-button-and-a-switch)
+- [A gauge](A-gauge)
+- [A scrolling graph](A-scrolling-graph)
+
+**Good practice**
+
+- [Keeping an app fast](Keeping-an-app-fast)
+- [Being a good neighbour](Being-a-good-neighbour)
+- [How we write our code](How-we-write-our-code)
 
 **The built-in tools**
 

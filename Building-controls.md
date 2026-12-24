@@ -1,0 +1,102 @@
+How to build the things an app shows: a number, a bar, a button, a gauge, a graph. Each page has a simple version and an advanced one, with the stylesheet it needs.
+
+| Page | Simple | Advanced |
+| --- | --- | --- |
+| [A readout and a bar](A-readout-and-a-bar) | a labelled number | a level bar with a peak marker and a warning colour |
+| [A button and a switch](A-button-and-a-switch) | a button | a switch that remembers its state |
+| [A gauge](A-gauge) | a needle | a needle that eases, with a number and a red zone |
+| [A scrolling graph](A-scrolling-graph) | a sweep graph | a graph that scrolls smoothly at a fixed rate |
+
+## The four rules
+
+Every control here keeps them. They are what the game's engine asks for.
+
+1. **Build the elements once.** Never while driving.
+2. **Afterwards change only text, a class, or `transform`.**
+3. **Write only when the value has changed.**
+4. **Keep the look in the stylesheet.** The script changes classes.
+
+The reasons are on [Keeping an app fast](Keeping-an-app-fast).
+
+## Each control is a function
+
+Every page gives a function that builds one control and returns what you call to update it:
+
+```js
+const speed = makeReadout(root, "SPEED");       // once, in attach
+
+speed.set("184 km/h");                          // every frame
+```
+
+Copy the function and its stylesheet into your app, and change the class names to your own.
+
+## Putting them together
+
+One app with all four advanced controls, reading the car every frame.
+
+```js
+const me = ACEUIAppLoader.app("controls");
+
+const attach = function (root) {
+    const state = {
+        speed: makeReadout(root, "SPEED"),
+        throttle: makeBar(root, "THR", { warnAt: 0.95 }),
+        revs: makeGauge(root, { min: 0, max: 100, redline: 90, unit: "%" }),
+        graph: makeScrollingGraph(root, { samples: 120, hz: 30 }),
+        graphOn: null,
+        last: 0,
+        ui: null
+    };
+
+    state.graphOn = makeSwitch(root, "Graph", "graph", true, function (on) {
+        root.classList.toggle("controls-nograph", !on);
+    });
+    root.classList.toggle("controls-nograph", !state.graphOn.isOn());
+    makeButton(root, "SHOW ALL", function () {
+        state.graphOn.set(true);
+        root.classList.remove("controls-nograph");
+    });
+
+    state.ui = me.panel(root, function (now) {
+        const car = window.ModelCurrentCar;
+
+        if (!car || !car.has_focused_car || ACEUIAppLoader.hudHidden()) { return; }
+
+        state.speed.set(Math.round(car.display_speed_kmh || 0) + " km/h");
+        state.throttle.set(car.gas_percent || 0, now);
+        state.revs.update((car.rpm_percent || 0) * 100, state.last ? now - state.last : 16);
+        state.graph.frame(car.gas_percent || 0, now);
+        state.last = now;
+    });
+
+    return state;
+};
+
+const detach = function (state) {
+    state.ui.stop();
+};
+
+me.mount(attach, detach);
+```
+
+```css
+#controls { position: absolute; left: 2rem; top: 8rem; width: 12rem; padding: 0.75rem; background-color: rgba(0, 0, 0, 0.75); color: #ffffff; font-size: 1rem; }
+#controls.controls-nograph .myapp-graph { display: none; }
+```
+
+The script file is the six functions from the four pages, then this. The stylesheet is theirs, then this.
+
+## Before you build your own
+
+- **A handful of options?** Use [an options window](An-options-window-for-your-app): the loader draws and stores them.
+- **A list that scrolls?** Use [`ACEUIAppLoader.scroll`](scroll-reference).
+- **A second surface?** Use [a window](Windows).
+- **On the game's own menus?** Use [the game's own controls](The-game's-own-controls).
+
+## See also
+
+- [Reading the game's data](Reading-the-game's-data)
+- [Keeping an app fast](Keeping-an-app-fast)
+- [Your first app](Your-first-app)
+
+<!-- written by tools/publish_wiki.py from docs/: change it there, not here -->
