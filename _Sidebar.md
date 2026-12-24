@@ -46,6 +46,7 @@
 - [The game's pages](The-game's-pages)
 - [The pages of a session](The-pages-of-a-session)
 - [The menu pages](The-menu-pages)
+- [Pages no player can reach](Pages-no-player-can-reach)
 - [The game's own controls](The-game's-own-controls)
 - [A section on the UI APPS tab](A-section-on-the-UI-APPS-tab)
 - [How the game's menus are built](How-the-game's-menus-are-built)
