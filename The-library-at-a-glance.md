@@ -18,7 +18,8 @@ One global, `ACEUIAppLoader` (also `window.ACEUIAppLoader`), with one part per s
 | `.pages` | changing the game's own menus | [pages](pages-reference) |
 | `.loader` | finding, loading and starting apps | [loader](loader-reference) |
 | `.uiapps` | the loader's section on the UI APPS tab | [uiapps](uiapps-reference) |
-| `.input` | keeping typed keys out of the car | [Taking the keyboard](Taking-the-keyboard) |
+| `.names` | noticing a different app under a name. Loader 0.31.0 (not released yet) | [names](names-reference) |
+| `.input` | keeping typed keys out of the car | [input](input-reference) |
 | `.drawer` | the app drawer | [drawer](drawer-reference) |
 | `.window` | draggable windows | [window](window-reference) |
 | `.settings` | an options window per app | [settings](settings-reference) |
