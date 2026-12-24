@@ -11,6 +11,13 @@ Support for custom UI apps in Assetto Corsa EVO. The loader and its downloads ar
 - [When something is not right](When-something-is-not-right)
 - [Updating and removing](Updating-and-removing)
 
+## Glossary
+
+- [Glossary](Glossary)
+- [Words for what you install](Words-for-what-you-install)
+- [Words for what is on the screen](Words-for-what-is-on-the-screen)
+- [Words in code](Words-in-code)
+
 ## Getting started
 
 - [Your first app](Your-first-app)
