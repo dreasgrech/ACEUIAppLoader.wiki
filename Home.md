@@ -43,6 +43,9 @@ Support for custom UI apps in Assetto Corsa EVO. The loader and its downloads ar
 ## Changing the game's menus
 
 - [Changing the game's menus](Changing-the-game's-menus)
+- [The game's pages](The-game's-pages)
+- [The pages of a session](The-pages-of-a-session)
+- [The menu pages](The-menu-pages)
 - [The game's own controls](The-game's-own-controls)
 - [A section on the UI APPS tab](A-section-on-the-UI-APPS-tab)
 - [How the game's menus are built](How-the-game's-menus-are-built)
