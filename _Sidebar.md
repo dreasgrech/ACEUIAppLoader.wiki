@@ -19,6 +19,7 @@
 
 - [Your first app](Your-first-app)
 - [Trying your app](Trying-your-app)
+- [When your app misbehaves](When-your-app-misbehaves)
 - [Shipping your app](Shipping-your-app)
 - [The app.json file](The-app.json-file)
 - [Naming your app](Naming-your-app)
@@ -29,6 +30,13 @@
 - [What the library already does](What-the-library-already-does)
 - [Naming work for the profiler](Naming-work-for-the-profiler)
 
+**Examples and recipes**
+
+- [A complete app](A-complete-app)
+- [A complete app, step by step](A-complete-app,-step-by-step)
+- [Recipes for a panel](Recipes-for-a-panel)
+- [Recipes for the game and the player](Recipes-for-the-game-and-the-player)
+
 **Guides**
 
 - [Reading the game's data](Reading-the-game's-data)
@@ -36,6 +44,7 @@
 - [How the game's storage behaves](How-the-game's-storage-behaves)
 - [Asking the game](Asking-the-game)
 - [How requests are kept apart](How-requests-are-kept-apart)
+- [Working with a controller](Working-with-a-controller)
 - [Joining the game's navigation](Joining-the-game's-navigation)
 - [Taking over the menu actions](Taking-over-the-menu-actions)
 - [Rules and limits of a navigation section](Rules-and-limits-of-a-navigation-section)
@@ -86,6 +95,7 @@
 
 - [Keeping an app fast](Keeping-an-app-fast)
 - [Being a good neighbour](Being-a-good-neighbour)
+- [After an update](After-an-update)
 - [How we write our code](How-we-write-our-code)
 
 **The built-in tools**
@@ -99,6 +109,7 @@
 
 **Reference**
 
+- [Which part do I need](Which-part-do-I-need)
 - [The library at a glance](The-library-at-a-glance)
 - [core](core-reference)
 - [console](console-reference)
@@ -149,5 +160,6 @@
 - [What the game provides for mods](What-the-game-provides-for-mods)
 - [When the game updates](When-the-game-updates)
 - [Builds that come out the same](Builds-that-come-out-the-same)
+- [Working on the loader itself](Working-on-the-loader-itself)
 
 <!-- written by tools/publish_wiki.py from docs/: change it there, not here -->

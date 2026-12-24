@@ -59,6 +59,7 @@ See [Testing your mod](Testing-your-mod).
 
 ## See also
 
+- [When your app misbehaves](When-your-app-misbehaves): it shows, and something is wrong
 - [Your first app](Your-first-app)
 - [Shipping your app](Shipping-your-app)
 

@@ -3,155 +3,23 @@ Support for custom UI apps in Assetto Corsa EVO. The loader and its downloads ar
 - **Playing with apps?** Start with [Installing the loader](Installing-the-loader).
 - **Writing an app or a mod?** Start with [Your first app](Your-first-app).
 
-## For players
+| Section | What is in it | Start at |
+| --- | --- | --- |
+| **For players** | installing the loader and apps, using them, and what to do when something is not right | [Installing the loader](Installing-the-loader) |
+| **Glossary** | what the words on these pages mean: mod, app, page, panel and the rest | [Glossary](Glossary) |
+| **Getting started** | a first app, how to try and ship it, its files, its name and its life | [Your first app](Your-first-app) |
+| **Examples and recipes** | one whole app step by step, and short answers to "how do I..." | [A complete app](A-complete-app) |
+| **Guides** | the game's data, keeping state, asking the game, controllers, notifications, dialogs and the keyboard | [Reading the game's data](Reading-the-game's-data) |
+| **Changing the game's menus** | the game's nineteen pages, and adding to its menus with its own controls | [Changing the game's menus](Changing-the-game's-menus) |
+| **The app drawer, windows and options** | the drawer, windows, and an options window drawn for your app | [The app drawer](The-app-drawer) |
+| **Building controls** | a readout, a bar, a button, a switch, a gauge and a graph, built for this engine | [Building controls](Building-controls) |
+| **Good practice** | keeping an app fast, living beside other apps, and surviving updates | [Keeping an app fast](Keeping-an-app-fast) |
+| **The built-in tools** | the Dev Console, the UI Profiler and the Capabilities Probe | [The built-in tools](The-built-in-tools) |
+| **Reference** | every part of the library, call by call, with two tested examples each | [Which part do I need](Which-part-do-I-need) |
+| **For authors of existing mods** | making a mod that replaces the game's files work beside the loader | [Making an existing mod work with the loader](Making-an-existing-mod-work-with-the-loader) |
+| **How the loader works** | how the game is made to load it, and how reliable that is | [How it works](How-it-works) |
 
-- [Installing the loader](Installing-the-loader)
-- [Installing an app](Installing-an-app)
-- [Using your apps](Using-your-apps)
-- [When something is not right](When-something-is-not-right)
-- [Updating and removing](Updating-and-removing)
-
-## Glossary
-
-- [Glossary](Glossary)
-- [Words for what you install](Words-for-what-you-install)
-- [Words for what is on the screen](Words-for-what-is-on-the-screen)
-- [Words in code](Words-in-code)
-
-## Getting started
-
-- [Your first app](Your-first-app)
-- [Trying your app](Trying-your-app)
-- [Shipping your app](Shipping-your-app)
-- [The app.json file](The-app.json-file)
-- [Naming your app](Naming-your-app)
-- [When an app takes over a name](When-an-app-takes-over-a-name)
-- [A pack of apps](A-pack-of-apps)
-- [The app lifecycle](The-app-lifecycle)
-- [The app handle](The-app-handle)
-- [What the library already does](What-the-library-already-does)
-- [Naming work for the profiler](Naming-work-for-the-profiler)
-
-## Guides
-
-- [Reading the game's data](Reading-the-game's-data)
-- [Keeping state](Keeping-state)
-- [How the game's storage behaves](How-the-game's-storage-behaves)
-- [Asking the game](Asking-the-game)
-- [How requests are kept apart](How-requests-are-kept-apart)
-- [Joining the game's navigation](Joining-the-game's-navigation)
-- [Taking over the menu actions](Taking-over-the-menu-actions)
-- [Rules and limits of a navigation section](Rules-and-limits-of-a-navigation-section)
-- [How the game's navigation works](How-the-game's-navigation-works)
-- [Showing a notification](Showing-a-notification)
-- [Kinds of notification](Kinds-of-notification)
-- [Asking in a dialog](Asking-in-a-dialog)
-- [Kinds of dialog](Kinds-of-dialog)
-- [Taking the keyboard](Taking-the-keyboard)
-- [How keyboard capture works](How-keyboard-capture-works)
-
-## Changing the game's menus
-
-- [Changing the game's menus](Changing-the-game's-menus)
-- [The game's pages](The-game's-pages)
-- [The pages of a session](The-pages-of-a-session)
-- [The menu pages](The-menu-pages)
-- [Pages no player can reach](Pages-no-player-can-reach)
-- [The game's own controls](The-game's-own-controls)
-- [A section on the UI APPS tab](A-section-on-the-UI-APPS-tab)
-- [How the game's menus are built](How-the-game's-menus-are-built)
-
-## The app drawer, windows and options
-
-- [The app drawer](The-app-drawer)
-- [The app drawer's own options](The-app-drawer's-own-options)
-- [How the drawer opens](How-the-drawer-opens)
-- [Highlighting your app from the drawer](Highlighting-your-app-from-the-drawer)
-- [Apps on the racing and free roam HUDs](Apps-on-the-racing-and-free-roam-HUDs)
-- [Where switches and settings are kept](Where-switches-and-settings-are-kept)
-- [Windows](Windows)
-- [Where a window opens](Where-a-window-opens)
-- [Windows that survive a reload](Windows-that-survive-a-reload)
-- [An options window for your app](An-options-window-for-your-app)
-- [Setting types](Setting-types)
-- [Laying out the options window](Laying-out-the-options-window)
-- [Right-click and the options window](Right-click-and-the-options-window)
-
-## Building controls
-
-- [Building controls](Building-controls)
-- [A readout and a bar](A-readout-and-a-bar)
-- [A button and a switch](A-button-and-a-switch)
-- [A gauge](A-gauge)
-- [A scrolling graph](A-scrolling-graph)
-
-## Good practice
-
-- [Keeping an app fast](Keeping-an-app-fast)
-- [Being a good neighbour](Being-a-good-neighbour)
-- [How we write our code](How-we-write-our-code)
-
-## The built-in tools
-
-- [The built-in tools](The-built-in-tools)
-- [The Dev Console](The-Dev-Console)
-- [Running JavaScript in the Dev Console](Running-JavaScript-in-the-Dev-Console)
-- [Dev Console commands](Dev-Console-commands)
-- [The UI Profiler](The-UI-Profiler)
-- [The Capabilities Probe](The-Capabilities-Probe)
-
-## Reference
-
-- [The library at a glance](The-library-at-a-glance)
-- [core](core-reference)
-- [console](console-reference)
-- [dom](dom-reference)
-- [keys](keys-reference)
-- [scroll](scroll-reference)
-- [input](input-reference)
-- [persist](persist-reference)
-- [panel](panel-reference)
-- [panel: how it behaves](How-a-panel-behaves)
-- [loop](loop-reference)
-- [shared](shared-reference)
-- [game](game-reference)
-- [dialog](dialog-reference)
-- [nav](nav-reference)
-- [notify](notify-reference)
-- [pages](pages-reference)
-- [loader](loader-reference)
-- [uiapps](uiapps-reference)
-- [names](names-reference)
-- [drawer](drawer-reference)
-- [window](window-reference)
-- [settings](settings-reference)
-
-## For authors of existing mods
-
-- [Making an existing mod work with the loader](Making-an-existing-mod-work-with-the-loader)
-- [Keeping your files in your own package](Keeping-your-files-in-your-own-package)
-- [Keeping the loader's name free](Keeping-the-loader's-name-free)
-- [If your mod installs or carries the loader](If-your-mod-installs-or-carries-the-loader)
-- [Reading which loader is installed](Reading-which-loader-is-installed)
-- [Useful things for an existing mod](Useful-things-for-an-existing-mod)
-- [Two mods that depend on each other](Two-mods-that-depend-on-each-other)
-- [What this engine does not do](What-this-engine-does-not-do)
-- [Testing your mod](Testing-your-mod)
-- [Reading the log](Reading-the-log)
-- [What we promise](What-we-promise)
-
-## How the loader works
-
-- [How it works](How-it-works)
-- [Why an override is a coin toss](Why-an-override-is-a-coin-toss)
-- [What makes the override reliable](What-makes-the-override-reliable)
-- [How reliable the override is](How-reliable-the-override-is)
-- [The first measurement](The-first-measurement)
-- [Finding the apps](Finding-the-apps)
-- [Rules that cost a launch to learn](Rules-that-cost-a-launch-to-learn)
-- [What the game provides for mods](What-the-game-provides-for-mods)
-- [When the game updates](When-the-game-updates)
-- [Builds that come out the same](Builds-that-come-out-the-same)
+Every page is listed in the sidebar, under these sections.
 
 They are published from the `docs` folder of the repository, where the rest of the documentation is: [docs](https://github.com/dreasgrech/ACEUIAppLoader/tree/main/docs).
 
