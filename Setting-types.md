@@ -1,4 +1,4 @@
-The kinds of row a options window can have.
+The kinds of row an options window can have.
 
 | Type | What the player sees |
 | --- | --- |

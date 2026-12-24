@@ -18,7 +18,6 @@ Start with [Changing the game's menus](Changing-the-game's-menus).
 | `slider` | one of the game's sliders |
 | `toggle` | one of the game's toggles |
 | `tooltip(node, text)` | a tooltip on an element |
-| `note` | a note beside a label |
 
 The button, slider and toggle can be focused by controller and keyboard.
 

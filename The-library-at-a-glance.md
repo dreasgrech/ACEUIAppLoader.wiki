@@ -21,9 +21,9 @@ One global, `ACEUIAppLoader` (also `window.ACEUIAppLoader`), with one part per s
 | `.input` | keeping typed keys out of the car | [Taking the keyboard](Taking-the-keyboard) |
 | `.drawer` | the app drawer | [drawer](drawer-reference) |
 | `.window` | draggable windows | [window](window-reference) |
-| `.settings` | a options window per app | [settings](settings-reference) |
+| `.settings` | an options window per app | [settings](settings-reference) |
 
-The parts down to `.uiapps` are listed in the order they load, because each builds on the ones before it.
+Each part builds on ones that load before it. The exact load order is `LIB_ORDER` in `tools/build_loader.py`.
 
 ## Where to start instead
 
