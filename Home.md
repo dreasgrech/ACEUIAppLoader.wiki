@@ -13,7 +13,7 @@ Support for custom UI apps in Assetto Corsa EVO. The loader and its downloads ar
 | **Changing the game's menus** | the game's nineteen pages, and adding to its menus with its own controls | [Changing the game's menus](Changing-the-game's-menus) |
 | **The app drawer, windows and options** | the drawer, windows, and an options window drawn for your app | [The app drawer](The-app-drawer) |
 | **Building controls** | a readout, a bar, a button, a switch, a gauge and a graph, built for this engine | [Building controls](Building-controls) |
-| **Good practice** | keeping an app fast, living beside other apps, and surviving updates | [Keeping an app fast](Keeping-an-app-fast) |
+| **Good practice** | keeping an app fast, living beside other apps, scope and names, patterns, and surviving updates | [Keeping an app fast](Keeping-an-app-fast) |
 | **The built-in tools** | the Dev Console, the UI Profiler and the Capabilities Probe | [The built-in tools](The-built-in-tools) |
 | **Reference** | every part of the library, call by call, with two tested examples each | [Which part do I need](Which-part-do-I-need) |
 | **For authors of existing mods** | making a mod that replaces the game's files work beside the loader | [Making an existing mod work with the loader](Making-an-existing-mod-work-with-the-loader) |

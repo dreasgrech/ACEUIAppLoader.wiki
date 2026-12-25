@@ -96,6 +96,8 @@
 - [Keeping an app fast](Keeping-an-app-fast)
 - [Being a good neighbour](Being-a-good-neighbour)
 - [After an update](After-an-update)
+- [Scope and names](Scope-and-names)
+- [Patterns we use](Patterns-we-use)
 - [How we write our code](How-we-write-our-code)
 
 **The built-in tools**

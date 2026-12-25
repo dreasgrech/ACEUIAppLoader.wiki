@@ -23,7 +23,7 @@ Everything on the page is shared.
 - **CSS classes:** start each with your app's name. `.myapp-row`, never `.row`.
 - **Element ids:** the same. Never one of the game's own, such as `btnBack`.
 - **Storage keys:** start each with your app's name. `me.storageKey` and `me.remember` do it for you.
-- **Globals:** one at most, named after your app. Share with other apps through `ACEUIAppLoader.shared`.
+- **Globals:** one at most, named after your app. Share with other apps through `ACEUIAppLoader.shared`. See [Scope and names](Scope-and-names).
 
 ## Do not take what is the player's
 

@@ -82,6 +82,8 @@ An app's colours and sizes are in its `.css` file. The script changes classes an
 
 ## See also
 
+- [Scope and names](Scope-and-names): why the wrapper matters
+- [Patterns we use](Patterns-we-use)
 - [Keeping an app fast](Keeping-an-app-fast)
 - [Being a good neighbour](Being-a-good-neighbour)
 - [Testing your mod](Testing-your-mod)
