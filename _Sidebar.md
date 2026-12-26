@@ -73,6 +73,7 @@
 - [The app drawer's own options](The-app-drawer's-own-options)
 - [How the drawer opens](How-the-drawer-opens)
 - [Highlighting your app from the drawer](Highlighting-your-app-from-the-drawer)
+- [Names on the drawer's parts](Names-on-the-drawer's-parts)
 - [Apps on the racing and free roam HUDs](Apps-on-the-racing-and-free-roam-HUDs)
 - [Where switches and settings are kept](Where-switches-and-settings-are-kept)
 - [Windows](Windows)
